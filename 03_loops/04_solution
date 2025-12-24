@@ -1,0 +1,5 @@
+strin="python"
+n=len(strin)
+
+for i in range(n):
+    print(strin[n-i-1],end="")

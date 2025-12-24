@@ -1,0 +1,15 @@
+str="teeter"
+# count=0
+# for i in str:
+#     for j in str:
+#         if i==j:
+#             count+=1
+#     if count<=1:
+#         print(i)
+#     else:
+#         count=0
+   
+for char in str:
+    if str.count(char)==1:
+        print(char)
+        break
